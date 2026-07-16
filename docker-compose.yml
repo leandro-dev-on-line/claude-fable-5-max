@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    container_name: techmind-api
+    ports:
+      - "8000:8000"
+    # Descomenta para pasar variables de entorno (p. ej. la configuración de OCI)
+    # env_file:
+    #   - .env
+    environment:
+      - TOP_PALABRAS_CLAVE=5
+      - TOP_RECOMENDACIONES=3
+    restart: unless-stopped

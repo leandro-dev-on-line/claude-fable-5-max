@@ -1,0 +1,8 @@
+# --- Dependencias adicionales para ejecutar el notebook de Ciencia de Datos ---
+-r requirements.txt
+
+matplotlib==3.10.8
+seaborn==0.13.2
+nbconvert==7.17.1
+ipykernel==7.3.0
+jupyterlab

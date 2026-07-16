@@ -1,0 +1,51 @@
+### TechMind API — ejemplos de peticiones
+### Compatible con la extensión "REST Client" de VS Code o el cliente HTTP de IntelliJ.
+
+@base = http://localhost:8000
+
+### 1. Estado del servicio
+GET {{base}}/salud
+
+### 2. Metadatos del modelo (algoritmo, categorías, métricas)
+GET {{base}}/info
+
+### 3. Categorías disponibles
+GET {{base}}/categorias
+
+### 4. Clasificar un contenido (endpoint principal)
+POST {{base}}/contenido
+Content-Type: application/json
+
+{
+  "titulo": "Introducción a Spring Boot",
+  "texto": "En este contenido se presentan los conceptos básicos para la creación de APIs REST utilizando Java y Spring Boot."
+}
+
+### 5. Otro ejemplo — Ciencia de Datos
+POST {{base}}/contenido
+Content-Type: application/json
+
+{
+  "titulo": "Clustering con K-Means",
+  "texto": "Tutorial de agrupamiento no supervisado usando scikit-learn y pandas para segmentar datos en grupos similares."
+}
+
+### 6. Otro ejemplo — Seguridad
+POST {{base}}/contenido
+Content-Type: application/json
+
+{
+  "titulo": "Autenticación con OAuth 2.0",
+  "texto": "Cómo proteger una API con OAuth 2.0 y tokens JWT, aplicando HTTPS y control de acceso por roles."
+}
+
+### 7. Procesamiento por lotes (JSON)
+POST {{base}}/contenido/lote
+Content-Type: application/json
+
+{
+  "contenidos": [
+    { "titulo": "API con FastAPI", "texto": "Construir una API REST con FastAPI y Python." },
+    { "titulo": "Índices SQL", "texto": "Optimizar consultas con índices en PostgreSQL." }
+  ]
+}

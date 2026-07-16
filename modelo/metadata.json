@@ -1,0 +1,114 @@
+{
+  "nombre_modelo": "TechMind - Clasificador temático de contenido técnico",
+  "version": "1.0.0",
+  "algoritmo": "TF-IDF (1-2 gramas) + Regresión Logística",
+  "categorias": [
+    "Backend",
+    "Bases de Datos",
+    "Ciencia de Datos",
+    "DevOps y Cloud",
+    "Frontend",
+    "Mobile",
+    "Seguridad"
+  ],
+  "n_documentos_entrenamiento": 246,
+  "metricas": {
+    "accuracy": 0.96,
+    "precision_macro": 0.9643,
+    "recall_macro": 0.9617,
+    "f1_macro": 0.9616,
+    "f1_macro_cv_media": 0.9678,
+    "f1_macro_cv_std": 0.0161,
+    "matriz_confusion": [
+      [
+        7,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "etiquetas_matriz": [
+      "Backend",
+      "Bases de Datos",
+      "Ciencia de Datos",
+      "DevOps y Cloud",
+      "Frontend",
+      "Mobile",
+      "Seguridad"
+    ]
+  },
+  "parametros": {
+    "tfidf_ngram_range": [
+      1,
+      2
+    ],
+    "tfidf_min_df": 1,
+    "tfidf_sublinear_tf": true,
+    "logreg_class_weight": "balanced",
+    "longitud_minima_texto": 15
+  },
+  "versiones_librerias": {
+    "scikit-learn": "1.8.0",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4",
+    "joblib": "1.5.3"
+  },
+  "fecha_entrenamiento": "2026-07-16T05:19:02.500319+00:00"
+}

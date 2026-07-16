@@ -1,0 +1,263 @@
+id,titulo,texto,categoria
+1,Fundamentos de índices,"En este tutorial se explican los conceptos de índices utilizando Oracle Database, con el fin de escalar el almacenamiento.",Bases de Datos
+2,Fundamentos de optimización de consultas,Resumen de optimización de consultas. Incluye ejemplos con SQLite orientados a escalar el almacenamiento.,Bases de Datos
+3,Introducción a GraphQL,GraphQL con Node.js: buenas prácticas y ejemplos aplicados para estructurar un backend mantenible.,Backend
+4,Fundamentos de infraestructura como código,Este contenido presenta infraestructura como código y muestra su aplicación con Kubernetes al garantizar alta disponibilidad.,DevOps y Cloud
+5,Fundamentos de interfaces móviles,Aprende interfaces móviles de forma práctica con Kotlin y descubre cómo optimizar el consumo de batería.,Mobile
+6,Interfaces móviles con Flutter,Este contenido presenta interfaces móviles y muestra su aplicación con Flutter al crear una interfaz nativa fluida.,Mobile
+7,Fundamentos de consistencia de datos,Consistencia de datos con Cassandra: buenas prácticas y ejemplos aplicados para asegurar la disponibilidad de la información.,Bases de Datos
+8,Respaldo y recuperación con Redis,"Introducción a respaldo y recuperación en Redis, cubriendo los fundamentos necesarios para diseñar un esquema eficiente.",Bases de Datos
+9,Guía de validación cruzada,Guía sobre validación cruzada con Seaborn. Se aborda cómo evaluar el desempeño del modelo paso a paso.,Ciencia de Datos
+10,Modelar datos de eventos para análisis,Diseñar un esquema de base de datos para eventos que facilite después el análisis exploratorio con pandas.,Bases de Datos
+11,Métricas de evaluación en Seaborn,"Introducción a métricas de evaluación en Seaborn, cubriendo los fundamentos necesarios para descubrir patrones en el conjunto de datos.",Ciencia de Datos
+12,Guía de gestión de permisos,Resumen de gestión de permisos. Incluye ejemplos con Swift orientados a crear una interfaz nativa fluida.,Mobile
+13,Introducción a vectorización TF-IDF,Este contenido presenta vectorización TF-IDF y muestra su aplicación con TensorFlow al preparar los datos para modelado.,Ciencia de Datos
+14,Go: validación de datos de entrada,Guía sobre validación de datos de entrada con Go. Se aborda cómo escalar la aplicación paso a paso.,Backend
+15,OWASP ZAP: control de acceso,Aprende control de acceso de forma práctica con OWASP ZAP y descubre cómo proteger la información sensible.,Seguridad
+16,Introducción a animaciones,Este contenido presenta animaciones y muestra su aplicación con CSS Grid al mantener un diseño consistente.,Frontend
+17,Middleware con Kafka,Este contenido presenta middleware y muestra su aplicación con Kafka al exponer servicios de negocio.,Backend
+18,Infraestructura como código en Jenkins,Aprende infraestructura como código de forma práctica con Jenkins y descubre cómo monitorear los servicios en producción.,DevOps y Cloud
+19,Introducción a controladores y servicios,Cómo implementar controladores y servicios usando Node.js y Express para integrar sistemas externos.,Backend
+20,Pipelines de despliegue con Jenkins,Pipelines de despliegue con Jenkins: buenas prácticas y ejemplos aplicados para reducir el tiempo de entrega.,DevOps y Cloud
+21,Guía de hooks,Resumen de hooks. Incluye ejemplos con Angular orientados a construir interfaces interactivas.,Frontend
+22,Webhooks con Node.js,"Introducción a webhooks en Node.js, cubriendo los fundamentos necesarios para procesar peticiones concurrentes.",Backend
+23,Oracle Database: consistencia de datos,Aprende consistencia de datos de forma práctica con Oracle Database y descubre cómo garantizar la integridad de los datos.,Bases de Datos
+24,Guía de métricas de evaluación,"En este curso se explican los conceptos de métricas de evaluación utilizando Seaborn, con el fin de preparar los datos para modelado.",Ciencia de Datos
+25,Guía de clasificación supervisada,"Introducción a clasificación supervisada en Seaborn, cubriendo los fundamentos necesarios para extraer conocimiento de los datos.",Ciencia de Datos
+26,Fundamentos de criptografía aplicada,"Introducción a criptografía aplicada en Keycloak, cubriendo los fundamentos necesarios para cumplir buenas prácticas de seguridad.",Seguridad
+27,Guía de consumo de APIs desde el móvil,Consumo de APIs desde el móvil con iOS: buenas prácticas y ejemplos aplicados para desarrollar una aplicación móvil.,Mobile
+28,Componentes reutilizables en TypeScript,Aprende componentes reutilizables de forma práctica con TypeScript y descubre cómo crear una SPA moderna.,Frontend
+29,Almacenamiento local cifrado en apps iOS,Guardar datos sensibles de forma cifrada en el dispositivo en una aplicación iOS desarrollada con Swift.,Mobile
+30,Manejo seguro de tokens con Vault,Aprende manejo seguro de tokens de forma práctica con Vault y descubre cómo mitigar vulnerabilidades comunes.,Seguridad
+31,Esquemas de datos en MariaDB,Resumen de esquemas de datos. Incluye ejemplos con MariaDB orientados a mejorar el rendimiento de las consultas.,Bases de Datos
+32,Hashing de contraseñas en OpenSSL,"En este video se explican los conceptos de hashing de contraseñas utilizando OpenSSL, con el fin de evitar accesos no autorizados.",Seguridad
+33,Fundamentos de control de acceso,Control de acceso con Vault: buenas prácticas y ejemplos aplicados para evitar accesos no autorizados.,Seguridad
+34,Fundamentos de consultas con JOIN,Resumen de consultas con JOIN. Incluye ejemplos con SQLite orientados a diseñar un esquema eficiente.,Bases de Datos
+35,Svelte: gestión de temas oscuro y claro,"Introducción a gestión de temas oscuro y claro en Svelte, cubriendo los fundamentos necesarios para construir interfaces interactivas.",Frontend
+36,Guía de agrupamiento con K-Means,Agrupamiento con K-Means con spaCy: buenas prácticas y ejemplos aplicados para preparar los datos para modelado.,Ciencia de Datos
+37,Guía de validación de datos de entrada,Este contenido presenta validación de datos de entrada y muestra su aplicación con Django al estructurar un backend mantenible.,Backend
+38,Introducción a infraestructura como código,Infraestructura como código con GitHub Actions: buenas prácticas y ejemplos aplicados para monitorear los servicios en producción.,DevOps y Cloud
+39,Introducción a autenticación y autorización,Resumen de autenticación y autorización. Incluye ejemplos con Vault orientados a mitigar vulnerabilidades comunes.,Seguridad
+40,Guía de consumo de APIs desde el móvil,Guía sobre consumo de APIs desde el móvil con iOS. Se aborda cómo optimizar el consumo de batería paso a paso.,Mobile
+41,Introducción a contenedores,Guía sobre contenedores con Ansible. Se aborda cómo garantizar alta disponibilidad paso a paso.,DevOps y Cloud
+42,Consistencia de datos con MySQL,"En este anotación de estudio se explican los conceptos de consistencia de datos utilizando MySQL, con el fin de garantizar la integridad de los datos.",Bases de Datos
+43,Criptografía aplicada con bcrypt,Guía sobre criptografía aplicada con bcrypt. Se aborda cómo evitar accesos no autorizados paso a paso.,Seguridad
+44,Modelado de datos en MariaDB,Modelado de datos con MariaDB: buenas prácticas y ejemplos aplicados para escalar el almacenamiento.,Bases de Datos
+45,Fundamentos de ciclo de vida de actividades,Resumen de ciclo de vida de actividades. Incluye ejemplos con React Native orientados a desarrollar una aplicación móvil.,Mobile
+46,Fundamentos de manejo de errores,Este contenido presenta manejo de errores y muestra su aplicación con Express al escalar la aplicación.,Backend
+47,Consumo de APIs desde el móvil con Android,Resumen de consumo de APIs desde el móvil. Incluye ejemplos con Android orientados a crear una interfaz nativa fluida.,Mobile
+48,Manejo seguro de tokens en OAuth 2.0,"En este artículo se explican los conceptos de manejo seguro de tokens utilizando OAuth 2.0, con el fin de mitigar vulnerabilidades comunes.",Seguridad
+49,Fundamentos de consumo de APIs desde el móvil,Este contenido presenta consumo de APIs desde el móvil y muestra su aplicación con SwiftUI al mejorar la experiencia en el dispositivo.,Mobile
+50,Introducción a controladores y servicios,Controladores y servicios con .NET: buenas prácticas y ejemplos aplicados para integrar sistemas externos.,Backend
+51,Guía de manejo de estado,Guía sobre manejo de estado con CSS Grid. Se aborda cómo mantener un diseño consistente paso a paso.,Frontend
+52,Angular: manejo de estado,Cómo implementar manejo de estado usando Angular y TypeScript para construir interfaces interactivas.,Frontend
+53,Guía de procesamiento de lenguaje natural,Procesamiento de lenguaje natural con Matplotlib: buenas prácticas y ejemplos aplicados para evaluar el desempeño del modelo.,Ciencia de Datos
+54,Fundamentos de componentes reutilizables,Componentes reutilizables con Next.js: buenas prácticas y ejemplos aplicados para construir interfaces interactivas.,Frontend
+55,Fundamentos de animaciones,Cómo implementar animaciones usando TypeScript y Svelte para crear una SPA moderna.,Frontend
+56,GESTIÓN DE PERMISOS EN REACT NATIVE,Cómo implementar gestión de permisos usando React Native y Kotlin para desarrollar una aplicación móvil.,Mobile
+57,Guía de hashing de contraseñas,Este contenido presenta hashing de contraseñas y muestra su aplicación con JWT al proteger la información sensible.,Seguridad
+58,Guía de manejo de estado,Manejo de estado con Angular: buenas prácticas y ejemplos aplicados para mantener un diseño consistente.,Frontend
+59,Fundamentos de clasificación supervisada,Clasificación supervisada con Jupyter: buenas prácticas y ejemplos aplicados para preparar los datos para modelado. https://ejemplo.com/ref,Ciencia de Datos
+60,Detección de anomalías en logs de acceso,Análisis de registros de acceso con pandas y scikit-learn para identificar patrones sospechosos de seguridad. <p>Leer más</p>,Ciencia de Datos
+61,GitHub Actions: monitoreo y observabilidad,Cómo implementar monitoreo y observabilidad usando GitHub Actions y Terraform para monitorear los servicios en producción.,DevOps y Cloud
+62,Introducción a protección contra XSS,"  En este anotación de estudio se explican los conceptos de protección contra XSS utilizando OpenSSL, con el fin de evitar accesos no autorizados.   ",Seguridad
+63,Navegación entre pantallas en Flutter,Aprende navegación entre pantallas de forma práctica con Flutter y descubre cómo desarrollar una aplicación móvil.,Mobile
+64,Introducción a renderizado condicional,Cómo implementar renderizado condicional usando Flexbox y Vue para crear una SPA moderna.,Frontend
+65,RabbitMQ: inyección de dependencias,Cómo implementar inyección de dependencias usando RabbitMQ y Laravel para procesar peticiones concurrentes.,Backend
+66,Guía de consultas con JOIN,"En este material de referencia se explican los conceptos de consultas con JOIN utilizando SQLite, con el fin de diseñar un esquema eficiente.",Bases de Datos
+67,Guía de ingeniería de características,Ingeniería de características con pandas: buenas prácticas y ejemplos aplicados para preparar los datos para modelado.,Ciencia de Datos
+68,Introducción a middleware,Guía sobre middleware con Spring Boot. Se aborda cómo integrar sistemas externos paso a paso.,Backend
+69,Fundamentos de contenedores,"Introducción a contenedores en Azure, cubriendo los fundamentos necesarios para reducir el tiempo de entrega.",DevOps y Cloud
+70,Introducción a replicación,  Guía sobre replicación con SQL Server. Se aborda cómo diseñar un esquema eficiente paso a paso.   ,Bases de Datos
+71,Fundamentos de reducción de dimensionalidad,Cómo implementar reducción de dimensionalidad usando pandas y NumPy para preparar los datos para modelado.,Ciencia de Datos
+72,Validación cruzada en TensorFlow,"En este material de referencia se explican los conceptos de validación cruzada utilizando TensorFlow, con el fin de entrenar un modelo predictivo.",Ciencia de Datos
+73,Fundamentos de validación de datos de entrada,Cómo implementar validación de datos de entrada usando Go y Node.js para exponer servicios de negocio.,Backend
+74,Microservicios en .NET,Resumen de microservicios. Incluye ejemplos con .NET orientados a procesar peticiones concurrentes.,Backend
+75,Guía de balanceo de carga,Balanceo de carga con Grafana: buenas prácticas y ejemplos aplicados para automatizar el despliegue.,DevOps y Cloud
+76,Limpieza de datos con PyTorch,"En este anotación de estudio se explican los conceptos de limpieza de datos utilizando PyTorch, con el fin de descubrir patrones en el conjunto de datos.",Ciencia de Datos
+77,Almacenamiento local con Kotlin,Resumen de almacenamiento local. Incluye ejemplos con Kotlin orientados a publicar la app en la tienda.,Mobile
+78,Introducción a GraphQL,"  Introducción a GraphQL en Go, cubriendo los fundamentos necesarios para escalar la aplicación.   ",Backend
+79,Manejo seguro de tokens en OAuth 2.0,"En este artículo se explican los conceptos de manejo seguro de tokens utilizando OAuth 2.0, con el fin de mitigar vulnerabilidades comunes.",Seguridad
+80,Fundamentos de controladores y servicios,Guía sobre controladores y servicios con Go. Se aborda cómo estructurar un backend mantenible paso a paso.,Backend
+81,Guía de diseño de UI declarativa,Guía sobre diseño de UI declarativa con Swift. Se aborda cómo crear una interfaz nativa fluida paso a paso.,Mobile
+82,Ciclo de vida de actividades con React Native,Resumen de ciclo de vida de actividades. Incluye ejemplos con React Native orientados a crear una interfaz nativa fluida.,Mobile
+83,Introducción a hooks,"Introducción a hooks en Redux, cubriendo los fundamentos necesarios para crear una SPA moderna. https://ejemplo.com/ref",Frontend
+84,Introducción a balanceo de carga,"  En este anotación de estudio se explican los conceptos de balanceo de carga utilizando GitLab CI, con el fin de gestionar la infraestructura de forma reproducible.   ",DevOps y Cloud
+85,Interfaces móviles en Kotlin,Aprende interfaces móviles de forma práctica con Kotlin y descubre cómo mejorar la experiencia en el dispositivo.,Mobile
+86,Notificaciones push en Flutter con backend,Implementar notificaciones push en una aplicación Flutter integrada con un servicio backend de mensajería.,Mobile
+87,Particionamiento con SQL Server,Aprende particionamiento de forma práctica con SQL Server y descubre cómo escalar el almacenamiento.,Bases de Datos
+88,Introducción a inyección de dependencias,Este contenido presenta inyección de dependencias y muestra su aplicación con Spring Boot al integrar sistemas externos.,Backend
+89,Pipeline de datos con pandas en contenedores,Ejecución de un pipeline de limpieza y transformación de datos con pandas dentro de contenedores Docker.,Ciencia de Datos
+90,Guía de gestión de permisos,Resumen de gestión de permisos. Incluye ejemplos con Swift orientados a crear una interfaz nativa fluida.,Mobile
+91,Guía de criptografía aplicada,Resumen de criptografía aplicada. Incluye ejemplos con Vault orientados a asegurar la comunicación entre servicios.,Seguridad
+92,Introducción a controladores y servicios,Controladores y servicios con .NET: buenas prácticas y ejemplos aplicados para integrar sistemas externos.,Backend
+93,Ingeniería de características en Jupyter,Aprende ingeniería de características de forma práctica con Jupyter y descubre cómo descubrir patrones en el conjunto de datos.,Ciencia de Datos
+94,GitHub Actions: balanceo de carga,Resumen de balanceo de carga. Incluye ejemplos con GitHub Actions orientados a gestionar la infraestructura de forma reproducible.,DevOps y Cloud
+95,Introducción a balanceo de carga,  Guía sobre balanceo de carga con Jenkins. Se aborda cómo monitorear los servicios en producción paso a paso.   ,DevOps y Cloud
+96,TLS: manejo seguro de tokens,"En este curso se explican los conceptos de manejo seguro de tokens utilizando TLS, con el fin de proteger la información sensible.",Seguridad
+97,Fundamentos de autenticación con JWT,Guía sobre autenticación con JWT con Go. Se aborda cómo estructurar un backend mantenible paso a paso.,Backend
+98,Guía de consumo de APIs desde el móvil,Consumo de APIs desde el móvil con iOS: buenas prácticas y ejemplos aplicados para desarrollar una aplicación móvil.,Mobile
+99,Introducción a protección contra XSS,Protección contra XSS con TLS: buenas prácticas y ejemplos aplicados para proteger la información sensible.,Seguridad
+100,Pruebas de integración en Flask,Aprende pruebas de integración de forma práctica con Flask y descubre cómo estructurar un backend mantenible.,Backend
+101,Fundamentos de monitoreo y observabilidad,"En este anotación de estudio se explican los conceptos de monitoreo y observabilidad utilizando Ansible, con el fin de garantizar alta disponibilidad.",DevOps y Cloud
+102,APIs REST con NestJS,"En este documentación se explican los conceptos de APIs REST utilizando NestJS, con el fin de escalar la aplicación.",Backend
+103,Cifrado de datos en bcrypt,Este contenido presenta cifrado de datos y muestra su aplicación con bcrypt al asegurar la comunicación entre servicios.,Seguridad
+104,Introducción a hashing de contraseñas,Este contenido presenta hashing de contraseñas y muestra su aplicación con TLS al evitar accesos no autorizados.,Seguridad
+105,Fundamentos de despliegue en la nube,"Introducción a despliegue en la nube en Kubernetes, cubriendo los fundamentos necesarios para automatizar el despliegue.",DevOps y Cloud
+106,Guía de protección contra XSS,Este contenido presenta protección contra XSS y muestra su aplicación con bcrypt al proteger la información sensible.,Seguridad
+107,Normalización en SQL Server,"Introducción a normalización en SQL Server, cubriendo los fundamentos necesarios para diseñar un esquema eficiente.",Bases de Datos
+108,Buenas prácticas de seguridad para apps Android,"Recomendaciones de seguridad para aplicaciones Android: almacenamiento seguro, permisos y comunicación cifrada.",Seguridad
+109,Autenticación y autorización en JWT,Cómo implementar autenticación y autorización usando JWT y Vault para proteger la información sensible.,Seguridad
+110,Jetpack Compose: almacenamiento local,Almacenamiento local con Jetpack Compose: buenas prácticas y ejemplos aplicados para desarrollar una aplicación móvil.,Mobile
+111,GraphQL en Kafka,Aprende GraphQL de forma práctica con Kafka y descubre cómo integrar sistemas externos.,Backend
+112,Introducción a interfaces móviles,Cómo implementar interfaces móviles usando Swift y SwiftUI para publicar la app en la tienda. https://ejemplo.com/ref,Mobile
+113,Consumir una API REST desde Android con Retrofit,Integrar una aplicación Android en Kotlin con una API REST usando Retrofit y corrutinas.,Mobile
+114,Fundamentos de balanceo de carga,Guía sobre balanceo de carga con Jenkins. Se aborda cómo reducir el tiempo de entrega paso a paso.,DevOps y Cloud
+115,Fundamentos de gestión de certificados,Este contenido presenta gestión de certificados y muestra su aplicación con OpenSSL al proteger la información sensible.,Seguridad
+116,Fundamentos de cifrado de datos,Resumen de cifrado de datos. Incluye ejemplos con OpenSSL orientados a proteger la información sensible.,Seguridad
+117,Introducción a contenedores,"Introducción a contenedores en Prometheus, cubriendo los fundamentos necesarios para gestionar la infraestructura de forma reproducible.",DevOps y Cloud
+118,Guía de enrutamiento del lado del cliente,Este contenido presenta enrutamiento del lado del cliente y muestra su aplicación con React al crear una SPA moderna.,Frontend
+119,Proteger endpoints REST con JWT en Spring Boot,"Cómo asegurar una API REST en Spring Boot mediante tokens JWT, filtros de seguridad y control de acceso por roles.",Backend
+120,Consumo de APIs con Next.js,Este contenido presenta consumo de APIs y muestra su aplicación con Next.js al construir interfaces interactivas.,Frontend
+121,Fundamentos de controladores y servicios,"Introducción a controladores y servicios en Kafka, cubriendo los fundamentos necesarios para escalar la aplicación.",Backend
+122,Android: manejo de estado en apps móviles,Cómo implementar manejo de estado en apps móviles usando Android y React Native para publicar la app en la tienda.,Mobile
+123,Optimización de rendimiento en Vite,"En este curso se explican los conceptos de optimización de rendimiento utilizando Vite, con el fin de mantener un diseño consistente.",Frontend
+124,Guía de animaciones,"En este tutorial se explican los conceptos de animaciones utilizando Next.js, con el fin de crear una SPA moderna.",Frontend
+125,Fundamentos de interfaces móviles,Cómo implementar interfaces móviles usando Kotlin y Swift para mejorar la experiencia en el dispositivo.,Mobile
+126,Infraestructura como código con Grafana,Resumen de infraestructura como código. Incluye ejemplos con Grafana orientados a monitorear los servicios en producción.,DevOps y Cloud
+127,Guía de gestión de temas oscuro y claro,Guía sobre gestión de temas oscuro y claro con Flexbox. Se aborda cómo crear una SPA moderna paso a paso.,Frontend
+128,Hashing de contraseñas con OWASP ZAP,Guía sobre hashing de contraseñas con OWASP ZAP. Se aborda cómo asegurar la comunicación entre servicios paso a paso.,Seguridad
+129,GitLab CI: monitoreo y observabilidad,Monitoreo y observabilidad con GitLab CI: buenas prácticas y ejemplos aplicados para gestionar la infraestructura de forma reproducible.,DevOps y Cloud
+130,Introducción a hashing de contraseñas,Este contenido presenta hashing de contraseñas y muestra su aplicación con TLS al evitar accesos no autorizados.,Seguridad
+131,Introducción a consultas con JOIN,"Introducción a consultas con JOIN en PostgreSQL, cubriendo los fundamentos necesarios para diseñar un esquema eficiente.",Bases de Datos
+132,Fundamentos de reducción de dimensionalidad,Cómo implementar reducción de dimensionalidad usando Seaborn y spaCy para preparar los datos para modelado.,Ciencia de Datos
+133,Fundamentos de pruebas de penetración,Este contenido presenta pruebas de penetración y muestra su aplicación con JWT al asegurar la comunicación entre servicios.,Seguridad
+134,Componentes reutilizables con CSS Grid,"En este guía práctica se explican los conceptos de componentes reutilizables utilizando CSS Grid, con el fin de construir interfaces interactivas.",Frontend
+135,CI/CD para una app React con GitHub Actions,Automatizar pruebas y despliegue de una aplicación React mediante un pipeline de GitHub Actions.,DevOps y Cloud
+136,Manejo de estado en apps móviles con React Native,Aprende manejo de estado en apps móviles de forma práctica con React Native y descubre cómo publicar la app en la tienda.,Mobile
+137,Guía de autenticación y autorización,Autenticación y autorización con Keycloak: buenas prácticas y ejemplos aplicados para asegurar la comunicación entre servicios.,Seguridad
+138,SwiftUI: publicación en tiendas de aplicaciones,"En este anotación de estudio se explican los conceptos de publicación en tiendas de aplicaciones utilizando SwiftUI, con el fin de publicar la app en la tienda.",Mobile
+139,Introducción a enrutamiento del lado del cliente,"En este material de referencia se explican los conceptos de enrutamiento del lado del cliente utilizando Vite, con el fin de mejorar la experiencia de usuario.",Frontend
+140,Guía de orquestación,Este contenido presenta orquestación y muestra su aplicación con Oracle Cloud Infrastructure al automatizar el despliegue.,DevOps y Cloud
+141,Particionamiento con Cassandra,Aprende particionamiento de forma práctica con Cassandra y descubre cómo garantizar la integridad de los datos.,Bases de Datos
+142,Balanceo de carga en Jenkins,"En este anotación de estudio se explican los conceptos de balanceo de carga utilizando Jenkins, con el fin de gestionar la infraestructura de forma reproducible.",DevOps y Cloud
+143,Guía de agrupamiento con K-Means,Agrupamiento con K-Means con spaCy: buenas prácticas y ejemplos aplicados para preparar los datos para modelado. https://ejemplo.com/ref,Ciencia de Datos
+144,Guía de renderizado condicional,Cómo implementar renderizado condicional usando Svelte y Next.js para mantener un diseño consistente.,Frontend
+145,Fundamentos de pruebas de integración,Aprende pruebas de integración de forma práctica con FastAPI y descubre cómo integrar sistemas externos.,Backend
+146,Vulnerabilidades OWASP con OpenSSL,Vulnerabilidades OWASP con OpenSSL: buenas prácticas y ejemplos aplicados para asegurar la comunicación entre servicios.,Seguridad
+147,Fundamentos de pruebas de integración,Pruebas de integración con Flask: buenas prácticas y ejemplos aplicados para estructurar un backend mantenible.,Backend
+148,Fundamentos de índices,Aprende índices de forma práctica con Oracle Database y descubre cómo escalar el almacenamiento.,Bases de Datos
+149,Pruebas de penetración en Vault,Resumen de pruebas de penetración. Incluye ejemplos con Vault orientados a mitigar vulnerabilidades comunes.,Seguridad
+150,RESPALDO Y RECUPERACIÓN CON POSTGRESQL,"En este anotación de estudio se explican los conceptos de respaldo y recuperación utilizando PostgreSQL, con el fin de diseñar un esquema eficiente.",Bases de Datos
+151,Fundamentos de formularios controlados,Este contenido presenta formularios controlados y muestra su aplicación con Next.js al mantener un diseño consistente.,Frontend
+152,Consumir una API REST desde React,Uso de hooks y fetch en React para consumir una API REST y renderizar los datos en componentes.,Frontend
+153,JWT: pruebas de penetración,"En este artículo se explican los conceptos de pruebas de penetración utilizando JWT, con el fin de cumplir buenas prácticas de seguridad.",Seguridad
+154,Replicación con MariaDB,Cómo implementar replicación usando MariaDB y MongoDB para escalar el almacenamiento.,Bases de Datos
+155,Procesamiento de lenguaje natural con XGBoost,  Aprende procesamiento de lenguaje natural de forma práctica con XGBoost y descubre cómo descubrir patrones en el conjunto de datos.   ,Ciencia de Datos
+156,Guía de ingeniería de características,Ingeniería de características con TensorFlow: buenas prácticas y ejemplos aplicados para preparar los datos para modelado.,Ciencia de Datos
+157,Guía de interfaces móviles,Aprende interfaces móviles de forma práctica con Flutter y descubre cómo optimizar el consumo de batería.,Mobile
+158,Servir un modelo de machine learning con FastAPI,Exponer un modelo de scikit-learn ya entrenado a través de una API REST construida con FastAPI.,Backend
+159,Guía de hooks,Aprende hooks de forma práctica con CSS Grid y descubre cómo reducir el tiempo de carga.,Frontend
+160,Replicación con MariaDB,Cómo implementar replicación usando MariaDB y MongoDB para escalar el almacenamiento.,Bases de Datos
+161,Guía de normalización,Normalización con SQLite: buenas prácticas y ejemplos aplicados para escalar el almacenamiento.,Bases de Datos
+162,Guía de transacciones y ACID,Transacciones y ACID con SQLite: buenas prácticas y ejemplos aplicados para escalar el almacenamiento.,Bases de Datos
+163,Detección de anomalías en pandas,"Introducción a detección de anomalías en pandas, cubriendo los fundamentos necesarios para evaluar el desempeño del modelo.",Ciencia de Datos
+164,Fundamentos de optimización de consultas,Aprende optimización de consultas de forma práctica con MySQL y descubre cómo mejorar el rendimiento de las consultas.,Bases de Datos
+165,Desplegar una app Vue con Vite,  Configurar el build de producción de una aplicación Vue con Vite y publicarla en un servidor estático.   ,Frontend
+166,Fundamentos de navegación entre pantallas,"En este curso se explican los conceptos de navegación entre pantallas utilizando iOS, con el fin de mejorar la experiencia en el dispositivo.",Mobile
+167,Guía de diseño de UI declarativa,"Introducción a diseño de UI declarativa en Kotlin, cubriendo los fundamentos necesarios para publicar la app en la tienda.",Mobile
+168,Guía de autenticación con JWT,"Introducción a autenticación con JWT en RabbitMQ, cubriendo los fundamentos necesarios para procesar peticiones concurrentes.",Backend
+169,Guía de criptografía aplicada,Resumen de criptografía aplicada. Incluye ejemplos con TLS orientados a evitar accesos no autorizados. https://ejemplo.com/ref,Seguridad
+170,Introducción a transacciones y ACID,Aprende transacciones y ACID de forma práctica con MariaDB y descubre cómo escalar el almacenamiento.,Bases de Datos
+171,Agrupamiento con K-Means con Matplotlib,Este contenido presenta agrupamiento con K-Means y muestra su aplicación con Matplotlib al evaluar el desempeño del modelo.,Ciencia de Datos
+172,Guía de accesibilidad web,Cómo implementar accesibilidad web usando Vue y Next.js para crear una SPA moderna.,Frontend
+173,Optimizar consultas de una API con índices en PostgreSQL,Mejorar el rendimiento de los endpoints de una API creando índices adecuados y analizando el plan de consulta en PostgreSQL.,Bases de Datos
+174,Fundamentos de consultas con JOIN,Consultas con JOIN con MariaDB: buenas prácticas y ejemplos aplicados para escalar el almacenamiento.,Bases de Datos
+175,Introducción a middleware,Guía sobre middleware con Spring Boot. Se aborda cómo integrar sistemas externos paso a paso.,Backend
+176,Gestión segura de secretos en Kubernetes,Uso de Vault y secretos de Kubernetes para proteger credenciales dentro de los pipelines de despliegue.,Seguridad
+177,INTRODUCCIÓN A INYECCIÓN DE DEPENDENCIAS,Inyección de dependencias con Kafka: buenas prácticas y ejemplos aplicados para exponer servicios de negocio.,Backend
+178,Criptografía aplicada en TLS,Cómo implementar criptografía aplicada usando TLS y OAuth 2.0 para mitigar vulnerabilidades comunes.,Seguridad
+179,Guía de despliegue en la nube,Este contenido presenta despliegue en la nube y muestra su aplicación con Jenkins al garantizar alta disponibilidad.,DevOps y Cloud
+180,Fundamentos de vectorización TF-IDF,  Vectorización TF-IDF con pandas: buenas prácticas y ejemplos aplicados para entrenar un modelo predictivo.   ,Ciencia de Datos
+181,Fundamentos de árboles de decisión,  Guía sobre árboles de decisión con spaCy. Se aborda cómo evaluar el desempeño del modelo paso a paso.   ,Ciencia de Datos
+182,Consumo de APIs con React,Resumen de consumo de APIs. Incluye ejemplos con React orientados a construir interfaces interactivas.,Frontend
+183,Fundamentos de gestión de secretos,Resumen de gestión de secretos. Incluye ejemplos con GitHub Actions orientados a monitorear los servicios en producción.,DevOps y Cloud
+184,Escaneo de vulnerabilidades en imágenes Docker,Integrar el escaneo de seguridad de imágenes de contenedores dentro del pipeline de entrega continua.,DevOps y Cloud
+185,Fundamentos de APIs REST,APIs REST con Node.js: buenas prácticas y ejemplos aplicados para escalar la aplicación.,Backend
+186,Consultas con JOIN en Cassandra,Este contenido presenta consultas con JOIN y muestra su aplicación con Cassandra al mejorar el rendimiento de las consultas.,Bases de Datos
+187,Introducción a vectorización TF-IDF,Guía sobre vectorización TF-IDF con NumPy. Se aborda cómo evaluar el desempeño del modelo paso a paso.,Ciencia de Datos
+188,Guía de escalado automático,"Introducción a escalado automático en Azure, cubriendo los fundamentos necesarios para monitorear los servicios en producción.",DevOps y Cloud
+189,Guía de autenticación y autorización,"Introducción a autenticación y autorización en JWT, cubriendo los fundamentos necesarios para cumplir buenas prácticas de seguridad.",Seguridad
+190,Guía de prevención de inyección SQL,  Guía sobre prevención de inyección SQL con HTTPS. Se aborda cómo cumplir buenas prácticas de seguridad paso a paso.   ,Seguridad
+191,Pendiente,   ,Frontend
+192,Automatización de infraestructura en Azure,Guía sobre automatización de infraestructura con Azure. Se aborda cómo garantizar alta disponibilidad paso a paso.,DevOps y Cloud
+193,Validación cruzada en Matplotlib,Validación cruzada con Matplotlib: buenas prácticas y ejemplos aplicados para preparar los datos para modelado.,Ciencia de Datos
+194,Implementar OAuth 2.0 en una API Express,Añadir autenticación y autorización con OAuth 2.0 a una API construida con Express en Node.js.,Seguridad
+195,Guía de clasificación supervisada,"Introducción a clasificación supervisada en Seaborn, cubriendo los fundamentos necesarios para extraer conocimiento de los datos.",Ciencia de Datos
+196,Guía de validación cruzada,Cómo implementar validación cruzada usando XGBoost y pandas para entrenar un modelo predictivo.,Ciencia de Datos
+197,MongoDB: consistencia de datos,  Aprende consistencia de datos de forma práctica con MongoDB y descubre cómo garantizar la integridad de los datos.   ,Bases de Datos
+198,Fundamentos de manipulación del DOM,Guía sobre manipulación del DOM con Tailwind CSS. Se aborda cómo construir interfaces interactivas paso a paso.,Frontend
+199,Desplegar una API FastAPI con Docker y Kubernetes,Empaquetar una API FastAPI en una imagen Docker y orquestar su despliegue con Kubernetes y escalado automático.,DevOps y Cloud
+200,Guía de balanceo de carga,Este contenido presenta balanceo de carga y muestra su aplicación con Grafana al garantizar alta disponibilidad.,DevOps y Cloud
+201,Transacciones y ACID con SQLite,Aprende transacciones y ACID de forma práctica con SQLite y descubre cómo asegurar la disponibilidad de la información.,Bases de Datos
+202,Guía de pipelines de despliegue,"Introducción a pipelines de despliegue en Kubernetes, cubriendo los fundamentos necesarios para reducir el tiempo de entrega.",DevOps y Cloud
+203,Guía de rate limiting,Resumen de rate limiting. Incluye ejemplos con Express orientados a procesar peticiones concurrentes. <p>Leer más</p>,Backend
+204,FLASK: MIDDLEWARE,Guía sobre middleware con Flask. Se aborda cómo exponer servicios de negocio paso a paso.,Backend
+205,Guía de ciclo de vida de actividades,Cómo implementar ciclo de vida de actividades usando SwiftUI y React Native para optimizar el consumo de batería. <p>Leer más</p>,Mobile
+206,Guía de redes neuronales,Guía sobre redes neuronales con Jupyter. Se aborda cómo descubrir patrones en el conjunto de datos paso a paso.,Ciencia de Datos
+207,Guía de consumo de APIs desde el móvil,Guía sobre consumo de APIs desde el móvil con Jetpack Compose. Se aborda cómo optimizar el consumo de batería paso a paso.,Mobile
+208,Nota,ok,Backend
+209,Cifrado de datos en reposo en Oracle Database,Configurar el cifrado transparente de datos en reposo para proteger la información almacenada en Oracle Database. https://ejemplo.com/ref,Bases de Datos
+210,Infraestructura como código con Oracle Cloud Infrastructure,Guía sobre infraestructura como código con Oracle Cloud Infrastructure. Se aborda cómo reducir el tiempo de entrega paso a paso.,DevOps y Cloud
+211,Diseño de UI declarativa con iOS,"En este video se explican los conceptos de diseño de UI declarativa utilizando iOS, con el fin de optimizar el consumo de batería.",Mobile
+212,Diseño de UI declarativa en React Native,"Introducción a diseño de UI declarativa en React Native, cubriendo los fundamentos necesarios para publicar la app en la tienda.",Mobile
+213,Introducción a optimización de rendimiento,Este contenido presenta optimización de rendimiento y muestra su aplicación con CSS Grid al construir interfaces interactivas.,Frontend
+214,Fundamentos de criptografía aplicada,"Introducción a criptografía aplicada en Keycloak, cubriendo los fundamentos necesarios para cumplir buenas prácticas de seguridad.",Seguridad
+215,Guía de vulnerabilidades OWASP,"En este artículo se explican los conceptos de vulnerabilidades OWASP utilizando Keycloak, con el fin de asegurar la comunicación entre servicios.",Seguridad
+216,Introducción a replicación,"En este video se explican los conceptos de replicación utilizando SQLite, con el fin de garantizar la integridad de los datos.",Bases de Datos
+217,Introducción a regresión,Cómo implementar regresión usando Matplotlib y Seaborn para descubrir patrones en el conjunto de datos.,Ciencia de Datos
+218,Ciclo de vida de actividades en Jetpack Compose,Resumen de ciclo de vida de actividades. Incluye ejemplos con Jetpack Compose orientados a optimizar el consumo de batería.,Mobile
+219,Introducción a manipulación del DOM,Este contenido presenta manipulación del DOM y muestra su aplicación con Redux al mejorar la experiencia de usuario.,Frontend
+220,Prevenir ataques XSS en formularios de React,Técnicas para sanitizar entradas y evitar cross-site scripting en formularios controlados de una aplicación React.,Frontend
+221,Fundamentos de infraestructura como código,  Aprende infraestructura como código de forma práctica con GitLab CI y descubre cómo gestionar la infraestructura de forma reproducible.   ,DevOps y Cloud
+222,Oracle Database: esquemas de datos,Aprende esquemas de datos de forma práctica con Oracle Database y descubre cómo diseñar un esquema eficiente.,Bases de Datos
+223,Fundamentos de publicación en tiendas de aplicaciones,Resumen de publicación en tiendas de aplicaciones. Incluye ejemplos con Kotlin orientados a optimizar el consumo de batería.,Mobile
+224,Fundamentos de infraestructura como código,Este contenido presenta infraestructura como código y muestra su aplicación con Kubernetes al garantizar alta disponibilidad.,DevOps y Cloud
+225,Métricas de evaluación con PyTorch,"En este curso se explican los conceptos de métricas de evaluación utilizando PyTorch, con el fin de extraer conocimiento de los datos.",Ciencia de Datos
+226,Manejo de errores con .NET,Resumen de manejo de errores. Incluye ejemplos con .NET orientados a procesar peticiones concurrentes.,Backend
+227,Introducción a APIs REST,"En este documentación se explican los conceptos de APIs REST utilizando Node.js, con el fin de estructurar un backend mantenible.",Backend
+228,Consistencia de datos con MySQL,"En este anotación de estudio se explican los conceptos de consistencia de datos utilizando MySQL, con el fin de garantizar la integridad de los datos.",Bases de Datos
+229,Diseño responsive con Vue,Resumen de diseño responsive. Incluye ejemplos con Vue orientados a crear una SPA moderna.,Frontend
+230,Fundamentos de gestión de secretos,Este contenido presenta gestión de secretos y muestra su aplicación con Terraform al automatizar el despliegue.,DevOps y Cloud
+231,Fundamentos de agrupamiento con K-Means,Este contenido presenta agrupamiento con K-Means y muestra su aplicación con XGBoost al entrenar un modelo predictivo.,Ciencia de Datos
+232,MICROSERVICIOS EN LARAVEL,Microservicios con Laravel: buenas prácticas y ejemplos aplicados para estructurar un backend mantenible.,Backend
+233,Orquestación en Azure,Guía sobre orquestación con Azure. Se aborda cómo automatizar el despliegue paso a paso.,DevOps y Cloud
+234,Vite: componentes reutilizables,Resumen de componentes reutilizables. Incluye ejemplos con Vite orientados a mejorar la experiencia de usuario.,Frontend
+235,Autenticación de usuarios en Django REST Framework,Configurar autenticación por token y permisos en una API construida con Django REST Framework.,Backend
+236,Guía de validación de datos de entrada,Resumen de validación de datos de entrada. Incluye ejemplos con Kafka orientados a estructurar un backend mantenible.,Backend
+237,SQLite: transacciones y ACID,"En este anotación de estudio se explican los conceptos de transacciones y ACID utilizando SQLite, con el fin de asegurar la disponibilidad de la información.",Bases de Datos
+238,Guía de optimización de consultas,Cómo implementar optimización de consultas usando PostgreSQL y SQL Server para asegurar la disponibilidad de la información.,Bases de Datos
+239,Limpieza de datos en pandas,"En este documentación se explican los conceptos de limpieza de datos utilizando pandas, con el fin de extraer conocimiento de los datos.",Ciencia de Datos
+240,Swift: manejo de estado en apps móviles,Guía sobre manejo de estado en apps móviles con Swift. Se aborda cómo optimizar el consumo de batería paso a paso.,Mobile
+241,GUÍA DE RENDERIZADO CONDICIONAL,"Introducción a renderizado condicional en Vue, cubriendo los fundamentos necesarios para reducir el tiempo de carga.",Frontend
+242,Guía de gestión de secretos,Aprende gestión de secretos de forma práctica con Oracle Cloud Infrastructure y descubre cómo monitorear los servicios en producción.,DevOps y Cloud
+243,Fundamentos de regresión,Resumen de regresión. Incluye ejemplos con Seaborn orientados a entrenar un modelo predictivo.,Ciencia de Datos
+244,Procesamiento de lenguaje natural con XGBoost,  Aprende procesamiento de lenguaje natural de forma práctica con XGBoost y descubre cómo descubrir patrones en el conjunto de datos.   ,Ciencia de Datos
+245,Fundamentos de seguridad de APIs,Guía sobre seguridad de APIs con Keycloak. Se aborda cómo asegurar la comunicación entre servicios paso a paso.,Seguridad
+246,Detección de anomalías en Jupyter,Este contenido presenta detección de anomalías y muestra su aplicación con Jupyter al evaluar el desempeño del modelo.,Ciencia de Datos
+247,Fundamentos de gestión de certificados,"En este documentación se explican los conceptos de gestión de certificados utilizando JWT, con el fin de cumplir buenas prácticas de seguridad.",Seguridad
+248,Diseño de UI declarativa en Android,Resumen de diseño de UI declarativa. Incluye ejemplos con Android orientados a crear una interfaz nativa fluida.,Mobile
+249,Introducción a APIs REST,"En este documentación se explican los conceptos de APIs REST utilizando Node.js, con el fin de estructurar un backend mantenible.",Backend
+250,Hooks en Next.js,Aprende hooks de forma práctica con Next.js y descubre cómo mejorar la experiencia de usuario.,Frontend
+251,Introducción a optimización de consultas,Cómo implementar optimización de consultas usando MariaDB y SQLite para asegurar la disponibilidad de la información.,Bases de Datos
+252,Introducción a agrupamiento con K-Means,Aprende agrupamiento con K-Means de forma práctica con PyTorch y descubre cómo preparar los datos para modelado.,Ciencia de Datos
+253,Diseño responsive en CSS Grid,Este contenido presenta diseño responsive y muestra su aplicación con CSS Grid al crear una SPA moderna.,Frontend
+254,Introducción a contenedores,"En este tutorial se explican los conceptos de contenedores utilizando Kubernetes, con el fin de gestionar la infraestructura de forma reproducible.",DevOps y Cloud
+255,Guía de infraestructura como código,"  En este curso se explican los conceptos de infraestructura como código utilizando Terraform, con el fin de automatizar el despliegue.   ",DevOps y Cloud
+256,Gestión de permisos en React Native,Guía sobre gestión de permisos con React Native. Se aborda cómo publicar la app en la tienda paso a paso.,Mobile
+257,Conectar una API de Node.js a MongoDB,Integración de un backend en Node.js con MongoDB usando Mongoose para persistir y consultar documentos.,Backend
+258,Fundamentos de detección de anomalías,  Cómo implementar detección de anomalías usando spaCy y Seaborn para descubrir patrones en el conjunto de datos.   ,Ciencia de Datos
+259,RabbitMQ: webhooks,"En este tutorial se explican los conceptos de webhooks utilizando RabbitMQ, con el fin de escalar la aplicación.",Backend
+260,Introducción a manejo de estado,Manejo de estado con React: buenas prácticas y ejemplos aplicados para construir interfaces interactivas.,Frontend
+261,Guardar predicciones de un modelo en PostgreSQL,Persistir las salidas de un modelo de clasificación en una base de datos PostgreSQL para su posterior consulta.,Ciencia de Datos
+262,Fundamentos de esquemas de datos,Guía sobre esquemas de datos con Oracle Database. Se aborda cómo mejorar el rendimiento de las consultas paso a paso.,Bases de Datos

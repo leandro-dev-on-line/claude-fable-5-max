@@ -1,0 +1,5 @@
+# --- Dependencia opcional para la integración con OCI Object Storage ---
+# Instalar solo si se va a usar OCI (USAR_OCI=true).
+-r requirements.txt
+
+oci   # SDK oficial de Oracle Cloud Infrastructure

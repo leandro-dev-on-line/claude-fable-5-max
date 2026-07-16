@@ -1,0 +1,8 @@
+titulo,texto
+Introducción a Spring Boot,Creación de APIs REST utilizando Java y Spring Boot con autenticación JWT.
+Componentes en React,Construcción de interfaces con componentes reutilizables y hooks en React y Tailwind CSS.
+Clustering con K-Means,Agrupamiento no supervisado con scikit-learn y pandas para segmentar datos.
+Índices en PostgreSQL,Optimizar el rendimiento de consultas SQL creando índices en PostgreSQL.
+Despliegue con Docker,Empaquetar y desplegar una aplicación con Docker y Kubernetes en la nube.
+Seguridad de APIs,Proteger endpoints con OAuth 2.0 y tokens JWT frente a accesos no autorizados.
+App Android con Kotlin,Consumir una API REST desde una aplicación Android usando Retrofit y Kotlin.
